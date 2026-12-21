@@ -113,19 +113,16 @@ public class RLDeerEntity extends Animal {
     }
 
     @Override
-    public SpawnGroupData finalizeSpawn(ServerLevelAccessor accessor, DifficultyInstance difficulty, MobSpawnType type, SpawnGroupData livingdata, CompoundTag compoundTag) {
-        livingdata = super.finalizeSpawn(accessor, difficulty, type, livingdata, compoundTag);
-        boolean gender = this.level().random.nextBoolean();
-        int ii = this.level().random.nextInt(5);
-
-        livingdata = new RLDeerEntity.DeerTypeData(gender);
-        this.setDeerGender(gender);
-
-        if (ii == 0) {
+    public SpawnGroupData finalizeSpawn(ServerLevelAccessor accessor, DifficultyInstance difficulty, MobSpawnType type, @Nullable SpawnGroupData groupData, @Nullable CompoundTag compoundTag) {
+        if (groupData == null) {
+            groupData = new AgeableMobGroupData(false);
+        }
+        SpawnGroupData data = super.finalizeSpawn(accessor, difficulty, type, groupData, compoundTag);
+        this.setDeerGender(accessor.getRandom().nextBoolean());
+        if (accessor.getRandom().nextInt(5) == 0) {
             this.setAge(-24000);
         }
-
-        return livingdata;
+        return data;
     }
 
     @Override
@@ -141,6 +138,4 @@ public class RLDeerEntity extends Animal {
         this.entityData.set(MALE, gender);
     }
 
-    public record DeerTypeData(boolean gender) implements SpawnGroupData {
-    }
 }

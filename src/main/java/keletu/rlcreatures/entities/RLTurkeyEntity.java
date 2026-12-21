@@ -142,14 +142,10 @@ public class RLTurkeyEntity extends Animal {
     }
 
     @Override
-    public SpawnGroupData finalizeSpawn(ServerLevelAccessor accessor, DifficultyInstance difficulty, MobSpawnType type, SpawnGroupData livingdata, CompoundTag compoundTag) {
-        livingdata = super.finalizeSpawn(accessor, difficulty, type, livingdata, compoundTag);
-        boolean i = this.level().random.nextBoolean();
-
-        livingdata = new RLTurkeyEntity.TurkeyTypeData(i);
-        this.setTurkeyGender(i);
-
-        return livingdata;
+    public SpawnGroupData finalizeSpawn(ServerLevelAccessor accessor, DifficultyInstance difficulty, MobSpawnType type, @Nullable SpawnGroupData groupData, @Nullable CompoundTag compoundTag) {
+        SpawnGroupData data = super.finalizeSpawn(accessor, difficulty, type, groupData, compoundTag);
+        this.setTurkeyGender(accessor.getRandom().nextBoolean());
+        return data;
     }
 
     @Override
@@ -165,6 +161,4 @@ public class RLTurkeyEntity extends Animal {
         this.entityData.set(TYPE, turkeyTypeId);
     }
 
-    public record TurkeyTypeData(boolean typeData) implements SpawnGroupData {
-    }
 }
