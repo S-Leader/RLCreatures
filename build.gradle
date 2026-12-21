@@ -27,7 +27,7 @@ group = 'keletu.rlcreatures'
 base {
     archivesName = 'RLCreatures'
 }
-archivesBaseName = 'rlcreatures'
+archivesBaseName = 'RLCreatures'
 
 java.toolchain.languageVersion = JavaLanguageVersion.of(17)
 
