@@ -1,0 +1,34 @@
+{
+  "rewards": {
+    "recipes": [
+      "rlcreatures:turkey_leg_cooked_from_campfire_cooking"
+    ]
+  },
+  "criteria": {
+    "has_turkey_leg_raw": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "rlcreatures:turkey_leg_raw"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "rlcreatures:turkey_leg_cooked_from_campfire_cooking"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_turkey_leg_raw",
+      "has_the_recipe"
+    ]
+  ],
+  "parent": "minecraft:recipes/root"
+}

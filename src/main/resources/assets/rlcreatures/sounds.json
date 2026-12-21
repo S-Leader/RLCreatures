@@ -1,0 +1,56 @@
+{
+  "deer_hurt": {
+    "sounds": [
+      "rlcreatures:entity/deer/hurt"
+    ]
+  },
+  "deer_dead": {
+    "sounds": [
+      "rlcreatures:entity/deer/dead"
+    ]
+  },
+  "dragonfly_ambient": {
+    "sounds": [
+      "rlcreatures:entity/dragonfly/ambient",
+      "rlcreatures:entity/dragonfly/ambient2"
+    ]
+  },
+  "pixie_hurt": {
+    "sounds": [
+      "rlcreatures:entity/pixie/pixie_hurt"
+    ]
+  },
+  "pixie_ambient": {
+    "sounds": [
+      "rlcreatures:entity/pixie/pixie_ambient"
+    ]
+  },
+  "turkey_ambient": {
+    "sounds": [
+      "rlcreatures:entity/turkey/ambient"
+    ]
+  },
+  "turkey_hurt": {
+    "sounds": [
+      "rlcreatures:entity/turkey/hurt"
+    ]
+  },
+  "turkey_dead": {
+    "sounds": [
+      "rlcreatures:entity/turkey/dead"
+    ]
+  },
+  "deer_walk": {
+    "sounds": [
+      "rlcreatures:entity/deer/step1",
+      "rlcreatures:entity/deer/step2",
+      "rlcreatures:entity/deer/step3"
+    ]
+  },
+  "turkey_walk": {
+    "sounds": [
+      "rlcreatures:entity/turkey/step1",
+      "rlcreatures:entity/turkey/step2"
+    ]
+  }
+}

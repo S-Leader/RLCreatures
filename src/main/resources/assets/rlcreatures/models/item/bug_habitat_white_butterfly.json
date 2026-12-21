@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "rlcreatures:item/bug_habitat_white_butterfly"
+  }
+}

@@ -1,0 +1,34 @@
+{
+  "rewards": {
+    "recipes": [
+      "rlcreatures:venison_cooked_from_campfire_cooking"
+    ]
+  },
+  "criteria": {
+    "has_venison_raw": {
+      "trigger": "minecraft:inventory_changed",
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "rlcreatures:venison_raw"
+            ]
+          }
+        ]
+      }
+    },
+    "has_the_recipe": {
+      "trigger": "minecraft:recipe_unlocked",
+      "conditions": {
+        "recipe": "rlcreatures:venison_cooked_from_campfire_cooking"
+      }
+    }
+  },
+  "requirements": [
+    [
+      "has_venison_raw",
+      "has_the_recipe"
+    ]
+  ],
+  "parent": "minecraft:recipes/root"
+}

@@ -1,0 +1,99 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "rlcreatures:item/bug_habitat_empty"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "rlcreatures:bug": 0,
+        "rlcreatures:variant": 0
+      },
+      "model": "rlcreatures:item/bug_habitat_empty"
+    },
+    {
+      "predicate": {
+        "rlcreatures:bug": 1,
+        "rlcreatures:variant": 1
+      },
+      "model": "rlcreatures:item/bug_habitat_orange_butterfly"
+    },
+    {
+      "predicate": {
+        "rlcreatures:bug": 1,
+        "rlcreatures:variant": 2
+      },
+      "model": "rlcreatures:item/bug_habitat_blue_butterfly"
+    },
+    {
+      "predicate": {
+        "rlcreatures:bug": 1,
+        "rlcreatures:variant": 3
+      },
+      "model": "rlcreatures:item/bug_habitat_purple_butterfly"
+    },
+    {
+      "predicate": {
+        "rlcreatures:bug": 1,
+        "rlcreatures:variant": 4
+      },
+      "model": "rlcreatures:item/bug_habitat_white_butterfly"
+    },
+    {
+      "predicate": {
+        "rlcreatures:bug": 1,
+        "rlcreatures:variant": 5
+      },
+      "model": "rlcreatures:item/bug_habitat_yellow_butterfly"
+    },
+    {
+      "predicate": {
+        "rlcreatures:bug": 2,
+        "rlcreatures:variant": 1
+      },
+      "model": "rlcreatures:item/bug_habitat_blue_dragonfly"
+    },
+    {
+      "predicate": {
+        "rlcreatures:bug": 2,
+        "rlcreatures:variant": 2
+      },
+      "model": "rlcreatures:item/bug_habitat_red_dragonfly"
+    },
+    {
+      "predicate": {
+        "rlcreatures:bug": 2,
+        "rlcreatures:variant": 3
+      },
+      "model": "rlcreatures:item/bug_habitat_green_dragonfly"
+    },
+    {
+      "predicate": {
+        "rlcreatures:bug": 2,
+        "rlcreatures:variant": 4
+      },
+      "model": "rlcreatures:item/bug_habitat_banded_dragonfly"
+    },
+    {
+      "predicate": {
+        "rlcreatures:bug": 3,
+        "rlcreatures:variant": 1
+      },
+      "model": "rlcreatures:item/bug_habitat_pink_pixie"
+    },
+    {
+      "predicate": {
+        "rlcreatures:bug": 3,
+        "rlcreatures:variant": 2
+      },
+      "model": "rlcreatures:item/bug_habitat_blue_pixie"
+    },
+    {
+      "predicate": {
+        "rlcreatures:bug": 3,
+        "rlcreatures:variant": 3
+      },
+      "model": "rlcreatures:item/bug_habitat_purple_pixie"
+    }
+  ]
+}

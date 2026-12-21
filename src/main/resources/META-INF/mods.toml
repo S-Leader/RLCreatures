@@ -1,0 +1,25 @@
+modLoader = "javafml"
+loaderVersion = "[46,)"
+license = "ARR"
+issueTrackerURL = ""
+
+[[mods]]
+modId = "rlcreatures"
+version = "${file.jarVersion}"
+displayName = "RLCreatures Mod by Keletu"
+credits = "keletu --> Leader Dev and Coder; XiaoKuKMC&Artsy --> Leader Artist; Keki --> Mascot"
+authors = "keletu, XiaoKuKMC, StarArtsy, Keki"
+description = "RLCreatures mod by keletu"
+
+[[dependencies.rlcreatures]]
+modId = "forge"
+mandatory = true
+versionRange = "[46,)"
+ordering = "NONE"
+side = "BOTH"
+[[dependencies.rlcreatures]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20,1.21)"
+ordering = "NONE"
+side = "BOTH"
